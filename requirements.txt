@@ -1,0 +1,21 @@
+# ============================================================
+# DÉPENDANCES - SONAS Détection de Dommages Automobiles
+# ============================================================
+# Installation : pip install -r requirements.txt
+
+# --- Interface Web ---
+gradio>=4.0.0
+
+# --- Vision par ordinateur ---
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# --- Modèle YOLO (Ultralytics YOLOv8/v11) ---
+ultralytics>=8.0.0
+
+# --- Génération de rapports Excel ---
+openpyxl>=3.1.0
+
+# --- Chargement de la configuration .env ---
+python-dotenv>=1.0.0
